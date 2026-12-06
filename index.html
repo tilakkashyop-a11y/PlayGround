@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#090b16">
+<title>Jujutsu Clash — Cursed Energy Awakens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="game" aria-label="Jujutsu Clash fighting game"></canvas>
+  <div id="touch-controls" aria-label="Touch fighting controls">
+    <div class="touch-cluster movement"><button data-key="a">◀</button><button data-key="w">▲</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
+    <div class="touch-cluster attacks"><button data-key="j">JAB</button><button data-key="k">HEAVY</button><button data-key="l">TECH</button><button data-key="u">DOMAIN</button><button data-key="i">ULT</button></div>
+  </div>
+  <div id="toast" aria-live="polite"></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
